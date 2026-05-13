@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <!-- =========================================
+         META TAGS
+    ========================================= -->
+
+    <meta charset="UTF-8">
+
+    <meta http-equiv="X-UA-Compatible"
+        content="IE=edge">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Nexora Secure AI</title>
+
+    <meta name="description"
+        content="Futuristic AI Authentication Form with advanced validation and premium UI.">
+
+    <!-- =========================================
+         GOOGLE FONTS
+    ========================================= -->
+
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- =========================================
+         FONT AWESOME
+    ========================================= -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- =========================================
+         CSS FILE
+    ========================================= -->
+
+    <link rel="stylesheet"
+        href="style.css">
+
+</head>
+
+<body>
+
+    <!-- =========================================
+         LOADER
+    ========================================= -->
+
+    <div class="loader-wrapper"
+        id="loaderWrapper">
+
+        <div class="loader"></div>
+
+    </div>
+
+    <!-- =========================================
+         BACKGROUND EFFECTS
+    ========================================= -->
+
+    <div class="bg-blur blur-1"></div>
+
+    <div class="bg-blur blur-2"></div>
+
+    <div class="particles"></div>
+
+    <!-- =========================================
+         MAIN CONTAINER
+    ========================================= -->
+
+    <main class="main-container">
+
+        <!-- =========================================
+             FORM CARD
+        ========================================= -->
+
+        <div class="form-card">
+
+            <!-- =========================================
+                 LEFT SIDE
+            ========================================= -->
+
+            <div class="form-left">
+
+                <div class="logo">
+
+                    <i class="fa-solid fa-shield-halved"></i>
+
+                    <span>Nexora Secure AI</span>
+
+                </div>
+
+                <h1>
+
+                    Welcome Back 👋
+
+                </h1>
+
+                <p>
+
+                    Access the future of AI-powered security
+                    with our premium authentication platform.
+
+                </p>
+
+                <!-- FEATURES -->
+
+                <div class="feature-list">
+
+                    <div class="feature-item">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                        <span>Advanced Security</span>
+
+                    </div>
+
+                    <div class="feature-item">
+
+                        <i class="fa-solid fa-bolt"></i>
+
+                        <span>Real-Time Validation</span>
+
+                    </div>
+
+                    <div class="feature-item">
+
+                        <i class="fa-solid fa-brain"></i>
+
+                        <span>AI Protection Layer</span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- =========================================
+                 RIGHT SIDE
+            ========================================= -->
+
+            <div class="form-right">
+
+                <!-- HEADER -->
+
+                <div class="form-header">
+
+                    <h2>Create Account</h2>
+
+                    <p>
+
+                        Join Nexora AI Platform
+
+                    </p>
+
+                </div>
+
+                <!-- =========================================
+                     FORM
+                ========================================= -->
+
+                <form id="authForm">
+
+                    <!-- NAME -->
+
+                    <div class="input-group">
+
+                        <i class="fa-solid fa-user"></i>
+
+                        <input
+                            type="text"
+                            id="name"
+                            required
+                        >
+
+                        <label>Full Name</label>
+
+                        <small class="error"></small>
+
+                    </div>
+
+                    <!-- EMAIL -->
+
+                    <div class="input-group">
+
+                        <i class="fa-solid fa-envelope"></i>
+
+                        <input
+                            type="email"
+                            id="email"
+                            required
+                        >
+
+                        <label>Email Address</label>
+
+                        <small class="error"></small>
+
+                    </div>
+
+                    <!-- PHONE -->
+
+                    <div class="input-group">
+
+                        <i class="fa-solid fa-phone"></i>
+
+                        <input
+                            type="tel"
+                            id="phone"
+                            required
+                        >
+
+                        <label>Phone Number</label>
+
+                        <small class="error"></small>
+
+                    </div>
+
+                    <!-- PASSWORD -->
+
+                    <div class="input-group password-group">
+
+                        <i class="fa-solid fa-lock"></i>
+
+                        <input
+                            type="password"
+                            id="password"
+                            required
+                        >
+
+                        <label>Password</label>
+
+                        <!-- TOGGLE -->
+
+                        <span
+                            class="toggle-password"
+                            id="togglePassword">
+
+                            <i class="fa-solid fa-eye"></i>
+
+                        </span>
+
+                        <small class="error"></small>
+
+                    </div>
+
+                    <!-- PASSWORD STRENGTH -->
+
+                    <div class="strength-container">
+
+                        <div class="strength-bar">
+
+                            <span id="strengthFill"></span>
+
+                        </div>
+
+                        <p id="strengthText">
+
+                            Password Strength
+
+                        </p>
+
+                    </div>
+
+                    <!-- TERMS -->
+
+                    <div class="terms">
+
+                        <input
+                            type="checkbox"
+                            id="terms"
+                        >
+
+                        <label for="terms">
+
+                            I agree to Terms & Conditions
+
+                        </label>
+
+                    </div>
+
+                    <!-- BUTTON -->
+
+                    <button
+                        type="submit"
+                        class="submit-btn"
+                        id="submitBtn">
+
+                        <span id="btnText">
+
+                            Create Account
+
+                        </span>
+
+                        <div class="btn-loader"
+                            id="btnLoader"></div>
+
+                    </button>
+
+                </form>
+
+                <!-- SOCIAL LOGIN -->
+
+                <div class="social-login">
+
+                    <p>Or Continue With</p>
+
+                    <div class="social-icons">
+
+                        <button>
+
+                            <i class="fa-brands fa-google"></i>
+
+                        </button>
+
+                        <button>
+
+                            <i class="fa-brands fa-github"></i>
+
+                        </button>
+
+                        <button>
+
+                            <i class="fa-brands fa-linkedin"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <!-- =========================================
+         SUCCESS MODAL
+    ========================================= -->
+
+    <div class="success-modal"
+        id="successModal">
+
+        <div class="modal-content">
+
+            <div class="success-icon">
+
+                <i class="fa-solid fa-circle-check"></i>
+
+            </div>
+
+            <h2>
+
+                Account Created Successfully 🚀
+
+            </h2>
+
+            <p>
+
+                Welcome to Nexora Secure AI Platform
+
+            </p>
+
+            <button id="closeModal">
+
+                Continue
+
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- =========================================
+         AI ASSISTANT
+    ========================================= -->
+
+    <div class="assistant-box">
+
+        <i class="fa-solid fa-robot"></i>
+
+        <span>
+
+            AI Tip:
+            Use a strong password with symbols & numbers.
+
+        </span>
+
+    </div>
+
+    <!-- =========================================
+         CURSOR GLOW
+    ========================================= -->
+
+    <div class="cursor-glow"></div>
+
+    <!-- =========================================
+         JAVASCRIPT
+    ========================================= -->
+
+    <script src="script.js"></script>
+
+</body>
+
+                                               </html>
